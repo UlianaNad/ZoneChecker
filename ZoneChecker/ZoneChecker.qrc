@@ -1,0 +1,12 @@
+<RCC>
+    <qresource>
+        <file>qtquickcontrols2.conf</file>
+        <file>ZoneChecker.qmlproject</file>
+        <file>ZoneChecker/Constants.qml</file>
+        <file>ZoneChecker/EventListModel.qml</file>
+        <file>ZoneChecker/EventListSimulator.qml</file>
+        <file>ZoneChecker/qmldir</file>
+        <file>ZoneCheckerContent/App.qml</file>
+        <file>ZoneCheckerContent/Screen01.qml</file>
+    </qresource>
+</RCC>
